@@ -1,0 +1,12 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "Vite Dev Server",
+      "runtimeExecutable": "cmd",
+      "runtimeArgs": ["/c", "npm", "run", "dev"],
+      "cwd": "E:\\swift-ship-connect-main\\swift-ship-connect-main",
+      "port": 8080
+    }
+  ]
+}

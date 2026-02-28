@@ -1,0 +1,12 @@
+# Secrets and environment files
+.env
+.env.*
+*.env
+
+# Claude Code settings (may contain API keys)
+.claude/settings.local.json
+
+# Large binaries
+*.exe
+*.bin
+node_modules/

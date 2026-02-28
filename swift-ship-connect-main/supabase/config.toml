@@ -1,0 +1,94 @@
+project_id = "uxjlhghytiysdtneiota"
+
+[functions.google-directions]
+verify_jwt = false
+
+[functions.geocode]
+verify_jwt = false
+
+[functions.navigation-tts]
+verify_jwt = false
+
+[functions.proximity-notification]
+verify_jwt = false
+
+[functions.send-push-notification]
+verify_jwt = false
+
+[functions.get-vapid-key]
+verify_jwt = false
+
+[functions.notification-trigger]
+verify_jwt = false
+
+[functions.send-email]
+verify_jwt = false
+
+[functions.ai-assistant]
+verify_jwt = false
+
+[functions.loyalty-service]
+verify_jwt = false
+
+[functions.notify-new-order]
+verify_jwt = false
+
+[functions.partner-api]
+verify_jwt = false
+
+[functions.kyc-notification]
+verify_jwt = false
+
+[functions.telegram-otp]
+verify_jwt = false
+
+[functions.kyc-ai-verify]
+verify_jwt = false
+
+[functions.password-reset]
+verify_jwt = false
+
+[functions.google-places-autocomplete]
+verify_jwt = false
+
+[functions.google-place-details]
+verify_jwt = false
+
+[functions.telegram-webhook]
+verify_jwt = false
+
+[functions.kyc-face-match]
+verify_jwt = false
+
+[functions.payment-webhook]
+verify_jwt = false
+
+[functions.create-payment]
+verify_jwt = false
+
+[functions.telegram-auth]
+verify_jwt = false
+
+[functions.auth-email-otp]
+verify_jwt = false
+
+[functions.auth-google-oauth]
+verify_jwt = false
+
+[functions.cleanup-auth-tokens]
+verify_jwt = false
+
+[functions.telegram-login]
+verify_jwt = false
+
+[functions.profile-sync]
+verify_jwt = false
+
+[functions.sign-document]
+verify_jwt = false
+
+[functions.upload-document]
+verify_jwt = false
+
+[functions.get-signed-url]
+verify_jwt = false
